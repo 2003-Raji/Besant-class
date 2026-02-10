@@ -1,0 +1,32 @@
+#flex-container{
+    background-color: lightbue;
+    padding:25px;
+    height:600px;
+    display:flex;
+}
+.flex-items{
+    list-style:none;
+    font-size:34px;
+    background-color: darkblue;
+    color:white;
+    padding:10px;
+    margin"1px;
+}
+.items-1{
+    order:4;
+}
+.item-2{
+    order-6;
+}
+.item-3{
+    order:1;
+}
+.item-4{
+    order:2;
+}
+.item-5{
+      order:3;
+}
+.item-6{
+    order:5;
+}

@@ -1,0 +1,37 @@
+h1{
+    color:red;
+    color:rgb(250,226,112);
+    color:hsl(209,744%,75.5);
+    color:#242424;
+}
+div>h1{
+    display:inline;
+    background-color: aqua;
+}
+div>span{
+    display:block;
+    background-color: blue;
+}
+div{
+    font-size:43px;
+    text-align:center;
+}
+h1{
+    position:absolute;
+    left:200px;
+    top:100px;
+}
+#fixed{
+    position:fixed;
+    right:0;
+    bottom:0;
+    border:5px solid green;
+    background-color: lightgreen;
+}
+#sticky{
+    border:5px solid orange;
+    background-color: light salmon;
+    position:sticky;
+    top:10px;
+    left:0;
+}

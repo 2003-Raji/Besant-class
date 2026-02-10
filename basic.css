@@ -1,0 +1,35 @@
+*{
+    color:red;
+}
+h1{
+    color:blue;
+    font-size:100px;
+}
+body{
+    background-color: purple;
+}
+#new{
+    color:beige;
+    font-size:10px;
+}
+.text{
+    color:yellow;
+    font-family:sherif;
+    font-size:100px;
+}
+div p{
+     color:green;
+}
+div p{
+    color:aqua;
+}
+a:link{
+    color:azure;
+}
+a:visited{
+    color:black;
+}
+a:visited{
+    color:blueviolet;
+}
+
