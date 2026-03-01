@@ -1,0 +1,57 @@
+
+
+
+
+------ 17/02/2026  3  problems ----
+
+1). Query the list of CITY names ending with vowels (a, e, i, o, u) from STATION. Your result cannot contain duplicates.
+
+Input Format
+
+The STATION table is described as follows:
+ field     type
+id          number
+city 
+state
+lat_n       number
+
+Answer Query:
+SELECT DISTINCT CITY
+FROM STATION
+WHERE RIGHT(CITY,1) IN ('a','e','i','o','u','A','E','I','O','U');
+
+
+
+2) Query the list of CITY names from STATION which have vowels (i.e., a, e, i, o, and u) as both their first and last characters. Your result cannot contain duplicates.
+
+Input Format
+
+The STATION table is described as follows:
+
+ field     type
+id        number
+city      varchar(10)
+state     varchar(10)
+lat_n     int
+
+Answer Query:
+select distinct city from station where left(city,1) ('a','e','i','o','u','A','E','I','O','U')and right(city,1)
+('a','e','i','o','u','A','E','I','O','U');
+
+
+3) Query the list of CITY names from STATION that do not start with vowels. Your result cannot contain duplicates.
+
+Input Format
+
+The STATION table is described as follows:
+  field   type
+id        number
+city      varchar(10)
+state     varchar(10)
+lat_n     number
+
+
+Answer QUery:
+SELECT DISTINCT CITY
+FROM STATION
+WHERE LEFT(CITY,1) NOT IN ('a','e','i','o','u','A','E','I','O','U');

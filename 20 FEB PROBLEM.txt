@@ -1,0 +1,14 @@
+Query the list of CITY names from STATION that do not start with vowels and do not end with vowels. Your result cannot contain duplicates.
+
+Input Format
+
+The STATION table is described as follows:
+
+field   type
+id      number
+city    varchar(20)
+state   varchar(20)
+lat_n   number
+
+
+Answer QUery:

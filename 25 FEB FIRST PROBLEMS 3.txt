@@ -1,0 +1,39 @@
+1).Query all columns (attributes) for every row in the CITY table.
+
+The CITY table is described as follows:
+
+field          type
+id             number
+name           varchar(20)
+countrycode    varchar(20)
+display_n      varchar(20)
+population     number
+
+Answer QUery:
+SELECT * FROM CITY;
+
+2).Query all columns for a city in CITY with the ID 1661.
+
+The CITY table is described as follows:
+field          type
+id             number
+name           varchar(20)
+countrycode    varchar(20)
+display_n      varchar(20)
+population     number
+
+Answer Query:
+SELECT * FROM CITY WHERE ID ='1661';
+
+3).Query all attributes of every Japanese city in the CITY table. The COUNTRYCODE for Japan is JPN.
+
+The CITY table is described as follows:
+field          type
+id             number
+name           varchar(20)
+countrycode    varchar(20)
+display_n      varchar(20)
+population     number
+
+aNSWER qUERY:
+SELECT * FROM CITY WHERE COUNTRYCODE='JPN';
